@@ -12,6 +12,8 @@ from .model import get_model
 from .routes import router
 
 
+import utils.transport
+import utils.session
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     """
